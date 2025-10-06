@@ -42,6 +42,8 @@ dependencies:
   # For caching network images
   cached_network_image: ^3.4.1
 
+  # Google Fonts
+  google_fonts: ^6.3.1
 
 dev_dependencies:
   flutter_lints: ^5.0.0
