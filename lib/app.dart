@@ -19,7 +19,7 @@ class MainApp extends StatelessWidget {
       builder: (context, child) => MaterialApp(
         debugShowCheckedModeBanner: false,
         theme: appTheme(),
-        initialRoute: Routes.login,
+        initialRoute: Routes.signup,
         onGenerateRoute: appRouter.onGenerateRoute,
       ),
     );
